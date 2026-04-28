@@ -29,7 +29,7 @@ int64_t draw_max_min_scale(int64_t min, int64_t max, char *screen_buffer);
 int64_t draw_graph(double power, double slope, double y_intercept, double b);
 
 int main() {
-    printf("a(x-b)^c+d");
+    printf("a(x-b)^c+d\n");
     double slope = ask_for_data("a");
     double b = ask_for_data("b");
     double power = ask_for_data("c");
